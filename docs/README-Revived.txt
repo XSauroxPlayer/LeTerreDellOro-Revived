@@ -1,5 +1,6 @@
 ﻿LE TERRE DELL'ORO - REVIVED
 https://github.com/XSauroxPlayer/LeTerreDellOro-Revived
+Support / Supporto: https://ko-fi.com/xsauroxplayer
 
 Le terre dell'oro (Spells of Gold, Jonquil Software / Buka Entertainment, 2002), Italian edition, for Windows 10
 and 11. No installation and no CD needed: run sog.exe.

@@ -2,6 +2,8 @@
 
 *[Read in English](README.md)*
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/xsauroxplayer)
+
 ![Il primo villaggio a 1280x720](docs/screenshot.png)
 
 **Le terre dell'oro** (Jonquil Software / Buka Entertainment, 2002), l'edizione italiana del gioco di ruolo e
@@ -113,3 +115,7 @@ Non parte se `sog.exe` è già in esecuzione. Variabili d'ambiente lette da `ddr
 
 Il codice di questo repository è sotto [licenza MIT](LICENSE). Le terre dell'oro e i suoi dati appartengono ai
 rispettivi titolari dei diritti.
+
+## Supporto
+
+Questo progetto è gratuito. Se ti è utile, puoi [offrirmi un caffè su Ko-fi](https://ko-fi.com/xsauroxplayer).

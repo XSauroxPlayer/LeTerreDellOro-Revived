@@ -2,6 +2,8 @@
 
 *[Leggi in italiano](README.it.md)*
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/xsauroxplayer)
+
 ![The first village at 1280x720](docs/screenshot.png)
 
 **Le terre dell'oro** (Jonquil Software / Buka Entertainment, 2002), the Italian edition of the role-playing and
@@ -109,3 +111,7 @@ It refuses to start while `sog.exe` is running. Environment variables read by `d
 
 The code in this repository is under the [MIT License](LICENSE). Le terre dell'oro and its data belong to their
 rights holders.
+
+## Support
+
+This project is free. If it is useful to you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/xsauroxplayer).
